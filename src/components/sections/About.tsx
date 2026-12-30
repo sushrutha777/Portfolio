@@ -36,9 +36,7 @@ export default function About() {
             </h3>
 
             <p className="text-slate-300 leading-relaxed mb-8 text-sm md:text-base">
-              Data Science undergraduate with hands-on experience building production-grade AI systems across Machine Learning, Deep Learning and Generative AI.
-              I build end-to-end RAG pipelines, LLM-powered applications and MLOps workflows, with a consistent focus on reliability, scalability and real-world impact.
-              Open to roles and collaborations where I can apply my expertise to build meaningful, AI-driven solutions.
+              Computer Science and Data Science graduate with hands-on experience developing intelligent applications across Machine Learning, Deep Learning, and Generative AI. Experienced in building end-to-end RAG pipelines, Agentic AI systems, LLM-powered applications, and MLOps workflows, alongside full-stack web development. Focused on developing scalable, reliable, and production-ready solutions that transform complex challenges into practical, real-world applications.
             </p>
 
             <div className="flex flex-wrap gap-4">
