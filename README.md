@@ -8,13 +8,6 @@ I am a Data Scientist and Machine Learning Engineer based in Bengaluru, India, s
 ## Live Website
 🌍 **[View My Portfolio Live](https://sushrutha-s-kottary.web.app/)**
 
-## Tech Stack (Portfolio)
-This portfolio is built with a focus on a highly professional, minimalistic, and modern aesthetic.
-- **Framework:** Next.js 15 (App Router)
-- **Styling:** Tailwind CSS v4
-- **Animations:** Framer Motion & React Three Fiber (Particle Background)
-- **Icons:** Lucide React
-
 ## Contact
 - **Email:** [sushruthaskottary777@gmail.com](mailto:sushruthaskottary777@gmail.com)
 - **LinkedIn:** [Sushrutha S Kottary](https://www.linkedin.com/in/sushrutha-s-kottary-994310291/)
